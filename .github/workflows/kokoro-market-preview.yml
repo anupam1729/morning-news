@@ -3,7 +3,6 @@ on:
   push:
     branches: [main]
     paths:
-      - market-script.txt
       - .github/workflows/kokoro-market-preview.yml
 permissions:
   contents: read
