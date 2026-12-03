@@ -28,7 +28,9 @@ jobs:
       - name: Render and verify MP3
         run: |
           python - <<'PY'
+          from datetime import datetime
           from pathlib import Path
+          from zoneinfo import ZoneInfo
           import re
           import subprocess
           import numpy as np
@@ -38,6 +40,8 @@ jobs:
           date, *paragraphs = Path("market-script.txt").read_text().splitlines()
           if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", date):
               raise ValueError("First line must be the market clip date.")
+          if date != datetime.now(ZoneInfo("Asia/Kolkata")).date().isoformat():
+              raise ValueError("The script date must be today in India.")
           engine = Kokoro("/tmp/kokoro.onnx", "/tmp/voices.bin")
           tracks = [engine.create(text.strip(), voice="af_sky", speed=1.0, lang="en-us")
                     for text in paragraphs if text.strip()]
@@ -58,13 +62,18 @@ jobs:
               raise ValueError(f"Unexpected runtime: {duration}")
           playlist = Path("news.m3u")
           lines = playlist.read_text().splitlines()
-          if (len(lines) < 3 or not lines[1].startswith("#EXTINF:")
-                  or lines[2].rsplit("/", 1)[-1] not in
-                  {f"market-update-{date}.mp3", name}):
-              raise ValueError("Current playlist does not have the matching market clip first.")
-          title = lines[1].split(",", 1)[1]
-          lines[1] = f"#EXTINF:{duration:.3f},{title}"
-          lines[2] = lines[2].rsplit("/", 1)[0] + "/" + name
+          if not lines or lines[0] != "#EXTM3U":
+              raise ValueError("Expected an M3U playlist.")
+          title = "Market update - " + date
+          market_url = "https://raw.githubusercontent.com/anupam1729/morning-news/main/" + name
+          first_file = lines[2].rsplit("/", 1)[-1] if len(lines) >= 3 else ""
+          if first_file.startswith("market-update-"):
+              if first_file not in {f"market-update-{date}.mp3", name}:
+                  raise ValueError("Playlist still contains a market update from another date.")
+              if lines[1].startswith("#EXTINF:"):
+                  title = lines[1].split(",", 1)[1]
+              lines[1:3] = []
+          lines[1:1] = [f"#EXTINF:{duration:.3f},{title}", market_url]
           playlist.write_text("\n".join(lines) + "\n")
           PY
       - name: Publish
