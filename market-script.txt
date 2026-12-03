@@ -1,10 +1,4 @@
 2026-12-03
-Market update for Thursday, the third of December. Figures checked at six seventeen A.M., India time.
-In India, twenty-four carat gold was one lakh, twenty-four thousand, nine hundred and thirty-three rupees per ten grams, before G S T. That was down three hundred and thirty-eight rupees, or zero point two seven percent, at the December second afternoon benchmark.
-In the December second U.S. session, the S and P five hundred fell zero point zero four percent.
-The Nasdaq Composite fell zero point four five percent.
-You Eye Path closed at eleven dollars and ninety cents, down thirty-seven cents, or three point zero two percent.
-[Business news]
-Business news for the third of December. Two company updates from the second of December.
-Coforge announced a platform, powered by Nuuron, to help companies move artificial intelligence agents from pilot projects into live use. The launch focuses on what happens after a prototype works, when companies need to deploy and manage agents in their everyday operations.
-Kabra Extrusion Technik said it completed and commissioned a battery energy storage project in Jaisalmer, Rajasthan, with a total capacity of fifteen megawatt-hours. Its new energy division delivered the project on a turnkey basis, covering engineering, procurement, and construction. Battery storage helps the grid use renewable power when generation and demand occur at different times.
+Gold price closed at one lakh twenty-four thousand nine hundred and thirty-three rupees per ten grams, before G S T, as on the second of December at five P M India time. It was zero point two seven percent, or three hundred and thirty-eight rupees, down. That is the latest available closing benchmark.
+The S and P five hundred closed zero point zero four percent down, and the Nasdaq Composite closed zero point four five percent down, as on the third of December at two thirty A M India time.
+You Eye Path's latest closing price was eleven dollars and ninety cents as on the third of December at two thirty A M India time. It was thirty-seven cents, or three point zero two percent, down.
