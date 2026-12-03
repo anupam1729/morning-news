@@ -4,3 +4,7 @@ In India, twenty-four carat gold was one lakh, twenty-four thousand, nine hundre
 In the December second U.S. session, the S and P five hundred fell zero point zero four percent.
 The Nasdaq Composite fell zero point four five percent.
 You Eye Path closed at eleven dollars and ninety cents, down thirty-seven cents, or three point zero two percent.
+[Business news]
+Business news for the third of December. Two company updates from the second of December.
+Coforge announced a platform, powered by Nuuron, to help companies move artificial intelligence agents from pilot projects into live use. The launch focuses on what happens after a prototype works, when companies need to deploy and manage agents in their everyday operations.
+Kabra Extrusion Technik said it completed and commissioned a battery energy storage project in Jaisalmer, Rajasthan, with a total capacity of fifteen megawatt-hours. Its new energy division delivered the project on a turnkey basis, covering engineering, procurement, and construction. Battery storage helps the grid use renewable power when generation and demand occur at different times.
