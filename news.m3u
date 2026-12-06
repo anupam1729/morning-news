@@ -1,7 +1,11 @@
 #EXTM3U
-#EXTINF:53.927,Market update - 2026-12-06
+#EXTINF:53.922,Market update - 2026-12-06
 https://raw.githubusercontent.com/anupam1729/morning-news/main/market-update-2026-12-06-sky.mp3
 #EXTINF:58.862,World news - AP NewsCast - 2026-12-06 03:31 IST
 https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8989193.mp3?modified=1796508574&sid=3270305&source=rss
+#EXTINF:21.920,Delhi News - 2026-12-06
+https://raw.githubusercontent.com/anupam1729/morning-news/main/delhi-news-2026-12-06-sky.mp3
 #EXTINF:146.233,Bengaluru Commute - Pink Line trials and Ejipura works - 2026-12-05 06:00 IST
 https://anchor.fm/s/fe1b66fc/podcast/play/130709271/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2F33344e27-8097-efdb-fe4b-cbcedd559811.mp3
+#EXTINF:16.435,Your Day - 2026-12-06
+https://raw.githubusercontent.com/anupam1729/morning-news/main/your-day-2026-12-06-sky.mp3
