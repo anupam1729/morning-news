@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths:
       - market-script.txt
+      - daily-segments.txt
+      - .github/workflows/kokoro-market.yml
 permissions:
   contents: write
 concurrency:
@@ -86,6 +88,26 @@ jobs:
               if len(lines) >= 5 and lines[4].rsplit("/", 1)[-1] == holdings_name:
                   lines[3:5] = []
               lines[3:3] = [f"#EXTINF:{holdings_duration:.3f},Business news - {date}", holdings_url]
+          extra = Path("daily-segments.txt")
+          if extra.exists():
+              extra_date, *body = extra.read_text().splitlines()
+              if extra_date == date:
+                  sections = "\n".join(body).split("\n[Your Day]\n")
+                  if len(sections) != 2 or not sections[0].startswith("[Delhi News]\n"):
+                      raise ValueError("Expected Delhi News and Your Day sections")
+                  for prefix, label, script in [
+                      ("delhi-news", "Delhi News", sections[0].split("\n", 1)[1]),
+                      ("your-day", "Your Day", sections[1])]:
+                      filename = f"{prefix}-{date}-sky.mp3"
+                      length = render(script.splitlines(), filename)
+                      url = market_url.rsplit("/", 1)[0] + "/" + filename
+                      pairs = [lines[i:i+2] for i in range(1, len(lines), 2)]
+                      pairs = [p for p in pairs if not p[1].rsplit("/", 1)[-1].startswith(prefix + "-")]
+                      index = len(pairs)
+                      if prefix == "delhi-news":
+                          index = next((i for i,p in enumerate(pairs) if any(k in p[0].lower() for k in ("bengaluru", "bangalore", "visa", "kellogg", "delhi events", "your day"))), len(pairs))
+                      pairs.insert(index, [f"#EXTINF:{length:.3f},{label} - {date}", url])
+                      lines = ["#EXTM3U"] + [v for p in pairs for v in p]
           playlist.write_text("\n".join(lines) + "\n")
           PY
       - name: Publish
@@ -96,6 +118,9 @@ jobs:
           if compgen -G 'morning-holdings-*-sky.mp3' > /dev/null; then
             git add morning-holdings-*-sky.mp3
           fi
+          for pattern in 'delhi-news-*-sky.mp3' 'your-day-*-sky.mp3'; do
+            if compgen -G "$pattern" > /dev/null; then git add -- $pattern; fi
+          done
           git diff --cached --quiet && exit 0
           git commit -m "Publish Kokoro Sky market audio"
           git push
