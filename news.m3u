@@ -1,9 +1,5 @@
 #EXTM3U
-#EXTINF:51.696,Market update - 2026-12-13
-https://raw.githubusercontent.com/anupam1729/morning-news/main/market-update-2026-12-13-sky.mp3
-#EXTINF:54.630,World news - AP NewsCast - 2026-12-13 02:27 IST
-https://audioboom.com/posts/8992057.mp3?modified=1797110076&sid=3270305&source=rss
-#EXTINF:29.445,Delhi News - 2026-12-13
-https://raw.githubusercontent.com/anupam1729/morning-news/main/delhi-news-2026-12-13-sky.mp3
-#EXTINF:137.953,Bengaluru News - Bengaluru Commute - Jatre Final Weekend and Ayushman Portability - 2026-12-12 10:58 IST
-https://d3ctxlq1ktw2nl.cloudfront.net/staging/2026-11-12/148b2d05-8431-104f-a5ad-d083d357eed5.mp3
+#EXTINF:58.914,World news - AP NewsCast - 2026-12-14 01:46 IST
+https://audioboom.com/posts/8992259.mp3?modified=1797193808&sid=3270305&source=rss
+#EXTINF:176.248,Bengaluru News - Bengaluru Commute - Midnight update - 2026-12-14 00:58 IST
+https://d3ctxlq1ktw2nl.cloudfront.net/staging/2026-11-13/4f6ba2af-afca-cfb7-347f-59a353d75cf2.mp3
