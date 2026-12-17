@@ -1,11 +1,5 @@
 #EXTM3U
-#EXTINF:48.264,Market update - 2026-12-16
-https://raw.githubusercontent.com/anupam1729/morning-news/main/market-update-2026-12-16-sky.mp3
-#EXTINF:143.726,Business news - BusinessLine Morning Report - 2026-12-15 08:30 IST
-https://traffic.megaphone.fm/THGU7033155364.mp3
-#EXTINF:177.980,World news - AP NewsCast - 2026-12-16 05:14 IST
-https://audioboom.com/posts/8994137.mp3?modified=1797378682&sid=3270305&source=rss
-#EXTINF:26.616,Delhi News - 2026-12-16
-https://raw.githubusercontent.com/anupam1729/morning-news/main/delhi-news-2026-12-16-sky.mp3
-#EXTINF:130.116,Bengaluru News - Bengaluru Commute - Karnataka weather and ODI preview - 2026-12-14 22:58 IST
-https://d3ctxlq1ktw2nl.cloudfront.net/staging/2026-11-14/66874521-2e28-ce73-62da-985c15d47944.mp3
+#EXTINF:143.726,Business news - BusinessLine Morning Report - 2026-12-16 08:30 IST
+https://traffic.megaphone.fm/THGU4951699702.mp3
+#EXTINF:177.980,World news - AP NewsCast - 2026-12-17 05:16 IST
+https://audioboom.com/posts/8994648.mp3?modified=1797466401&sid=3270305&source=rss
