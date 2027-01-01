@@ -1,9 +1,5 @@
 #EXTM3U
-#EXTINF:52.416,Market update - 2026-12-31
-https://raw.githubusercontent.com/anupam1729/morning-news/main/market-update-2026-12-31-sky.mp3
-#EXTINF:119.850,Business - WSJ Minute Briefing - China's electric and hybrid car subsidies - recorded before the US close - 2026-12-30 22:47 IST
-https://dowjones.simplecastaudio.com/b68c4579-ee34-4081-9265-f1ac73db8dbc/episodes/c38e3ec0-c457-417f-82c8-d1a348792d33/audio/128/default.mp3?aid=rss_feed&awCollectionId=b68c4579-ee34-4081-9265-f1ac73db8dbc&awEpisodeId=c38e3ec0-c457-417f-82c8-d1a348792d33&feed=1GoCgj5h
-#EXTINF:177.980,World News - AP NewsCast - 2026-12-31 06:14 IST
-https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/8999849.mp3?modified=1798678152&sid=3270305&source=rss
-#EXTINF:32.088,Delhi News - 2026-12-31
-https://raw.githubusercontent.com/anupam1729/morning-news/main/delhi-news-2026-12-31-sky.mp3
+#EXTINF:110.211,Business - WSJ Minute Briefing - Oil and yields before the US close - 2026-12-31 22:58 IST
+https://dowjones.simplecastaudio.com/b68c4579-ee34-4081-9265-f1ac73db8dbc/episodes/0d729f5f-afa3-44e6-94a8-22806ff88541/audio/128/default.mp3?aid=rss_feed&awCollectionId=b68c4579-ee34-4081-9265-f1ac73db8dbc&awEpisodeId=0d729f5f-afa3-44e6-94a8-22806ff88541&feed=1GoCgj5h
+#EXTINF:177.980,World news - AP NewsCast - 2027-01-01 05:18 IST
+https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/9000074.mp3?modified=1798761044&sid=3270305&source=rss
