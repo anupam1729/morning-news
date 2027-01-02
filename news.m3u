@@ -1,9 +1,3 @@
 #EXTM3U
-#EXTINF:52.224,Market update - 2027-01-01
-https://raw.githubusercontent.com/anupam1729/morning-news/main/market-update-2027-01-01-sky.mp3
-#EXTINF:110.211,Business - WSJ Minute Briefing - Oil and yields before the US close - 2026-12-31 22:58 IST
-https://dowjones.simplecastaudio.com/b68c4579-ee34-4081-9265-f1ac73db8dbc/episodes/0d729f5f-afa3-44e6-94a8-22806ff88541/audio/128/default.mp3?aid=rss_feed&awCollectionId=b68c4579-ee34-4081-9265-f1ac73db8dbc&awEpisodeId=0d729f5f-afa3-44e6-94a8-22806ff88541&feed=1GoCgj5h
-#EXTINF:177.980,World news - AP NewsCast - 2027-01-01 05:18 IST
-https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/9000074.mp3?modified=1798761044&sid=3270305&source=rss
-#EXTINF:19.632,Delhi News - 2027-01-01
-https://raw.githubusercontent.com/anupam1729/morning-news/main/delhi-news-2027-01-01-sky.mp3
+#EXTINF:177.980,World news - AP NewsCast - 2027-01-02 05:18 IST
+https://dts.podtrac.com/redirect.mp3/audioboom.com/posts/9000246.mp3?modified=1798849106&sid=3270305&source=rss
